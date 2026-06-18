@@ -3,10 +3,10 @@
   "version": "0.0.0",
   "private": true,
   "dependencies": {
-    "archiver": "^3.0.0",
+    "archiver": "^8.0.0",
     "file": "*",
-    "glob": "^7.1.3",
-    "markdown-it": "~3.0.5",
+    "glob": "^13.0.6",
+    "markdown-it": "~14.2.0",
     "metascript": "~1.0.0"
   }
 }
